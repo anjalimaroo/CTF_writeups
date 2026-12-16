@@ -6,7 +6,7 @@ Download the given file using the command :
 
 <br>
         
-![wget](https://github.com/anjalimaroo/CTF_writeups/blob/main/Challenges/imgs/0_HnKdtUnuo-heLAhH.webp?raw=true)
+![wget](https://github.com/anjalimaroo/CTF_writeups/blob/main/imgs/0_HnKdtUnuo-heLAhH.webp?raw=true)
 
 ## Step 2
 Unzip the file using the command
@@ -15,7 +15,7 @@ You will get a prompt to enter password enter the password.
 
 <br>
 
-![unzip](https://github.com/anjalimaroo/CTF_writeups/blob/main/Challenges/imgs/0_DUKLbOvJGeHaMG43.webp)
+![unzip](https://github.com/anjalimaroo/CTF_writeups/blob/main/imgs/0_DUKLbOvJGeHaMG43.webp)
 
 ## Step 3
 lets see what we have in the folder via commands to change the directory and list the contents
@@ -24,7 +24,7 @@ lets see what we have in the folder via commands to change the directory and lis
 
 <br>
 
-![](https://github.com/anjalimaroo/CTF_writeups/blob/main/Challenges/imgs/0_aiyRZwEPimRhVWfk.webp)
+![](https://github.com/anjalimaroo/CTF_writeups/blob/main/imgs/0_aiyRZwEPimRhVWfk.webp)
 
 ## Step 4
 Let’s see what pass is via command
@@ -33,7 +33,7 @@ Let’s see what pass is via command
 
 <br>
 
-![](https://github.com/anjalimaroo/CTF_writeups/blob/main/Challenges/imgs/0_Miifdo-M5AVQW9aE.webp)
+![](https://github.com/anjalimaroo/CTF_writeups/blob/main/imgs/0_Miifdo-M5AVQW9aE.webp)
 
 It is executable so lets convert .exe to string format via command
 
@@ -41,7 +41,7 @@ It is executable so lets convert .exe to string format via command
 
 <br>
 
-![](https://github.com/anjalimaroo/CTF_writeups/blob/main/Challenges/imgs/0_hKqlK66ZUSDEfXn7.webp)
+![](https://github.com/anjalimaroo/CTF_writeups/blob/main/imgs/0_hKqlK66ZUSDEfXn7.webp)
 
 On analyzing the result we now have password.
 
@@ -54,7 +54,7 @@ Enter the above retrieved password and the flag
 
 <br>
 
-![](https://github.com/anjalimaroo/CTF_writeups/blob/main/Challenges/imgs/0_RM4TmINUzQBPc3Tp.webp)
+![](https://github.com/anjalimaroo/CTF_writeups/blob/main/imgs/0_RM4TmINUzQBPc3Tp.webp)
 
 ---
 
